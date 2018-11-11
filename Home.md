@@ -8,19 +8,19 @@ Modosc was designed to make it easier to implement real-time interaction scenari
 The initial alpha release of Modosc works with Qualisys motion capture systems which can stream data as Open Sound Control (OSC) messages. The name _Modosc_ comes from "motion descriptors OSC". The implementation of Modosc relies heavily on the o.dot framework from CNMAT.
 
 ## Getting Started
-_[Soon this section will describe...]_
+_[Soon this section will describe:]_
 
 ### Installing Modosc
 
 ### A simple starter patch
 
 ## Motion Descriptors
-_(Documentation for each descriptor will be added here soon.)_
+_[Documentation for each descriptor will be added here soon.]_
 
 Modosc data is structured into two basic data types: _points_ and _groups_. Points represent a single entity in space. The most common use of a point is to store the 3D position of a specific MoCap marker. A point can also store both orientation and position for a 6 degree-of-freedom (6DOF) rigid body. A _group_ is a named group of points. For example all the points on someones left arm might be put in a group named "leftArm". Some Modosc descriptors operate on points, while others operate on groups.
 
 ### Point Descriptors
-* mo.qtm3D
+* ****mo.qtm3D
 * mo.qtm6Deuler
 * mo.velocity
 * mo.acceleration
