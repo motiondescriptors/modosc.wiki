@@ -17,10 +17,18 @@ _[Soon this section will describe:]_
 ## Motion Descriptors
 _[Documentation for each descriptor will be added here soon.]_
 
-Modosc data is structured into two basic data types: _points_ and _groups_. Points represent a single entity in space. The most common use of a point is to store the 3D position of a specific MoCap marker. A point can also store both orientation and position for a 6 degree-of-freedom (6DOF) rigid body. A _group_ is a named group of points. For example all the points on someones left arm might be put in a group named "leftArm". Some Modosc descriptors operate on points, while others operate on groups.
+Modosc data is structured into two basic data types: _points_ and _groups_. 
+
+A _point_ represents a single entity in space. The most common use of a point is to store the 3D position of a specific MoCap marker. Since many MoCap systems can identify small sets of markers in a unique static configuration and transmit both a position and orientation, a point can also store both orientation and position for such a 6 degree-of-freedom (6DOF) rigid body. 
+
+A _group_ is a named group of points. For example all the marker points on a mover's left arm might be put in a group named "leftArm". 
+
+Some Modosc descriptors operate on points, while others operate on groups.
 
 ### Point Descriptors
-* **mo.qtm3F**
+- **mo.qtm3F**
+Blah blah blah
+
 * **mo.qtm3D**
 * **mo.qtm6Deuler**
 * **mo.velocity**
