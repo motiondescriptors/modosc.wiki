@@ -26,26 +26,25 @@ A _group_ is a named group of points. For example all the marker points on a mov
 Some Modosc descriptors operate on points, while others operate on groups.
 
 ### Point Descriptors
-- **mo.qtm3F**
-Blah blah blah
+- **mo.qtm3D** takes as input the OSC messages coming from the Qualisys Track Manager (QTM) software. It re-formats 3D position data into the OSC namespace used for points in Modosc. (It also removes the original messages from the OSC bundle). The arguments to this object are the names of the 3D markers coming from QTM. For example, [mo.qtm3D /handL /handR] will look for points named /handL and /handR, and when they exist in the OSC bundle, will reformat each as a message `/modosc/points/point_name/pos: [x, y, z]`.
 
-* **mo.qtm3D**
-* **mo.qtm6Deuler**
-* **mo.velocity**
-* **mo.acceleration**
-* **mo.jerk**
-* **mo.positionLPF**
-* **mo.fluidity**
-* **mo.newStaticPoint**
+- **mo.qtm6Deuler** takes as input the OSC messages coming from QTM which represent 6DOF rigid bodies using position and Euler angles. It reformats this data into the modosc namespace and removes the original messages. The arguments to mo.qtm6Deuler are the names of the 6D markers coming from QTM. It outputs two messages for each 6DOF rigid body, where one has position (`/modosc/points/point_name/pos: [x, y, z]`) and the other has orientation (`/modosc/points/point_name/rot: [roll, pitch ,yaw]`).
+
+- **mo.velocity**
+- **mo.acceleration**
+- **mo.jerk**
+- **mo.positionLPF**
+- **mo.fluidity**
+- **mo.newStaticPoint**
 
 ### Group Descriptors
-* **mo.group**
-* **mo.setWeights**
-* **mo.boundingBox**
-* **mo.centroid**
-* **mo.centerOfMass**
-* **mo.contractionIndex**
-* **mo.distance**
-* **mo.qom**
+- **mo.group**
+- **mo.setWeights**
+- **mo.boundingBox**
+- **mo.centroid**
+- **mo.centerOfMass**
+- **mo.contractionIndex**
+- **mo.distance**
+- **mo.qom**
 
  
