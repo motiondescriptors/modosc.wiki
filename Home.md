@@ -8,7 +8,12 @@ Modosc was designed to make it easier to implement real-time interaction scenari
 The initial alpha release of Modosc works with Qualisys motion capture systems which can stream data as Open Sound Control (OSC) messages. The name _Modosc_ comes from "motion descriptors OSC". The implementation of Modosc relies heavily on the o.dot framework from CNMAT.
 
 ## Getting Started
-_[Soon this section will describe:]_
+
+Checkout these video tutorials:
+- [Motion Capture and Max: Points and Basic Kinematic Features (Modosc Tutorial 1)](https://www.youtube.com/watch?v=ZWGaGE_CSVA)
+- [Motion Capture and Max: Groups, Quantity of Motion, Contraction Index (Modosc Tutorial 2)](https://youtu.be/hwCz_grwFco)
+
+_[We will add a detailed text description directly in the wiki soon!]_
 
 ### Installing Modosc
 
