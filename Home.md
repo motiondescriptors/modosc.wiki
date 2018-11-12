@@ -16,11 +16,12 @@ Checkout these video tutorials:
 _[We will add a detailed text description directly in the wiki soon!]_
 
 ### Installing Modosc
-
+_[Coming soon]_
 ### A simple starter patch
+_[Coming soon]_
 
 ## Motion Descriptors
-_[Documentation for each descriptor will be added here soon.]_
+_[Documentation for each descriptor is in progress.]_
 
 Modosc data is structured into two basic data types: _points_ and _groups_. 
 
